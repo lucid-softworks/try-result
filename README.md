@@ -5,6 +5,7 @@ Adapt a synchronous throwing API to `@lucid-softworks/result`.
 ```ts
 import { tryResult } from "@lucid-softworks/try-result";
 
+const input = '{"name":"Ada"}';
 const parsed = tryResult(
   () => JSON.parse(input) as unknown,
   (cause) => ({ type: "invalid-json" as const, cause }),
